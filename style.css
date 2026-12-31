@@ -23,19 +23,18 @@ h1{font-size:clamp(46px,5.65vw,84px);letter-spacing:-.065em}
 .actions{justify-content:center;gap:11px}
 .icon{display:grid;place-items:center;padding:0;width:45px;height:45px}
 h2{font-size:clamp(30px,2.55vw,40px);margin-bottom:28px}
-.grid,.row,.about{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.grid,.row{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .cover{display:block;border-radius:14px;overflow:hidden}
 .cover img{width:100%;height:auto;display:block;transition:transform .55s}
 .card:hover img{transform:scale(1.035)}
 .meta{margin:19px 0 9px;font-size:14px}
 h3{font-size:clamp(23px,2vw,31px);letter-spacing:-.04em}
-.card p,.row p,.about p,.small{color:#585858;line-height:1.55;margin-top:10px}
+.card p,.row p,.small{color:#585858;line-height:1.55;margin-top:10px}
 .card p{max-width:50ch;font-size:17px}
 section+section,.next{margin-top:112px}
-.row,.about,.next,footer{padding:32px 0;border-top:1px solid #dedede}
-.row h3,.about h3{font-size:24px}
-.row p,.about p{font-size:17px}
-.about h3:not(:first-child){margin-top:32px}
+.row,.next,footer{padding:32px 0;border-top:1px solid #dedede}
+.row h3{font-size:24px}
+.row p{font-size:17px}
 footer{margin-top:80px;font-size:15px;gap:20px;flex-wrap:wrap;padding-bottom:44px}
 .story .intro{padding-bottom:56px}
 .story h1{max-width:940px;margin:18px auto;font-size:clamp(43px,5vw,74px)}
@@ -60,7 +59,7 @@ figcaption{margin-top:15px}
 .brand{font-size:19px}
 nav{order:3;width:100%;justify-content:center;font-size:14px}
 html{scroll-padding-top:115px}
-.grid,.row,.about{grid-template-columns:1fr;gap:14px}
+.grid,.row{grid-template-columns:1fr;gap:14px}
 .grid{gap:44px}
 .intro{padding:54px 0 76px}
 h1{font-size:clamp(39px,10.6vw,59px)}
@@ -84,11 +83,6 @@ footer{margin-top:48px}
 .row h4+p{margin-top:5px}
 .numbers{display:flex;gap:12%;padding:23px 30px;background:#f6f6f6;border-radius:14px;margin:25px 0 32px;font-size:15px;color:#555}
 .numbers strong{display:block;font-size:clamp(29px,3vw,44px);letter-spacing:-.05em;font-weight:500;color:#111}
-.bio{max-width:850px;font-size:clamp(21px,2vw,30px);line-height:1.4;letter-spacing:-.035em;margin-bottom:44px}
-.about{grid-template-columns:repeat(3,1fr);gap:4%;padding:34px 0 48px}
-.about p{margin-top:19px}
-.about strong{font-weight:500;color:#111}
-.about small{font-size:14px}
 .topic{display:grid;grid-template-columns:27% 1fr;align-items:center;gap:6%;border-top:1px solid #ddd;padding:24px 0}
 .topic img{width:100%;height:auto}
 .topic p{margin-top:10px;font-size:17px}
@@ -96,13 +90,12 @@ p+.topic{margin-top:30px}
 .chart{height:auto}
 article>.pill{margin-top:30px}
 @media(max-width:800px){
-.row,.about{grid-template-columns:1fr;gap:24px}
+.row{grid-template-columns:1fr;gap:24px}
 .row>div:first-child{position:static}
 .row{padding:28px 0;gap:15px}
 .row h3{font-size:22px}
 .row>div:first-child p{margin-top:3px;font-size:15px}
 .numbers{padding:16px;gap:8%;font-size:13px}
-.about>div+div{border-top:1px solid #ddd;padding-top:26px}
 .topic{grid-template-columns:1fr;gap:14px}
 .topic img{width:175px;justify-self:center}
 }
@@ -123,3 +116,22 @@ article>.pill{margin-top:30px}
 .contents{display:none}
 }
 @media(max-width:720px){.reading{margin-top:34px}.credit{text-align:left}}
+.bio{max-width:760px;font-size:clamp(19px,1.65vw,24px);line-height:1.48;letter-spacing:-.029em;margin-bottom:54px}
+.bio p+p{margin-top:1em}
+.profile-group{display:grid;grid-template-columns:32% 1fr;column-gap:5%;align-items:baseline;border-top:1px solid #ddd;padding:34px 0;font-size:18px}
+.profile-group h3{font-size:26px}
+.degree{display:grid;grid-template-columns:1fr auto;gap:4px 18px;align-items:baseline}
+.degree h4{margin:0;font-size:21px;font-weight:500;letter-spacing:-.03em}
+.degree span,.degree p{font-size:16px;color:#575757}
+.degree p{grid-column:1/-1}
+.credentials{list-style:none;padding:0;margin:0}
+.credentials li+li,.degree+.degree{border-top:1px solid #e4e4e4;margin-top:18px;padding-top:18px}
+.profile-group .links{flex-wrap:wrap;gap:14px 26px}
+@media(max-width:760px){
+.profile-group{grid-template-columns:1fr;gap:20px;padding:26px 0;font-size:17px}
+.profile-group h3{font-size:24px}
+.degree{grid-template-columns:1fr;gap:4px}
+.degree h4{font-size:19px}
+.degree span{order:3;font-size:14px}
+.bio{margin-bottom:36px}
+}
