@@ -125,7 +125,14 @@ article>.pill{margin-top:30px}
 .degree span,.degree p{font-size:16px;color:#575757}
 .degree p{grid-column:1/-1}
 .credentials{list-style:none;padding:0;margin:0}
-.credentials li+li,.degree+.degree{border-top:1px solid #e4e4e4;margin-top:18px;padding-top:18px}
+.portfolio .intro p{max-width:760px}
+.credentials a{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 0}
+.credentials svg{flex:none}
+.credentials a:is(:hover,:focus-visible) span{text-decoration:underline;text-underline-offset:4px}
+.credentials li+li{border-top:1px solid #e4e4e4}
+.credentials li:first-child a{padding-top:0}
+.credentials li:last-child a{padding-bottom:0}
+.degree+.degree{border-top:1px solid #e4e4e4;margin-top:18px;padding-top:18px}
 .profile-group .links{flex-wrap:wrap;gap:14px 26px}
 @media(max-width:760px){
 .profile-group{grid-template-columns:1fr;gap:20px;padding:26px 0;font-size:17px}
